@@ -2,7 +2,7 @@
 
 ## 下载与安装
 
-1. 在 Releases 中按平台选择版本，下载安装包和 `SHA256SUMS-GITHUB.txt` 或对应校验文件；原始文件名可在 `INSTALLERS-GITHUB.json` 中查看。
+1. 在 Releases 中按平台选择版本，下载安装包和 `SHA256SUMS-COMPLETE.txt` 或对应校验文件；原始文件名可在 `INSTALLERS-COMPLETE.json` 中查看。
 2. macOS 使用 `shasum -a 256 文件名`，Windows PowerShell 使用 `Get-FileHash 文件名 -Algorithm SHA256`，核对结果。
 3. macOS：解压 ZIP，将其中的应用放入“应用程序”并打开。如果显示安装助手，按提示操作。
 4. Windows：运行 EXE 安装程序，或完整解压 ZIP 后运行其中的 `Veylume.exe`；不要只复制单个 EXE。
