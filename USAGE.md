@@ -1,5 +1,10 @@
 # Veylume 使用说明
 
+Veylume 是一款截图软件：通过自定义快捷键选择屏幕区域，截图后可贴在屏幕上、保存到本地或复制到剪贴板。
+
+官方网站：[veylume.netlify.app](https://veylume.netlify.app/)。
+安装包与历史版本：[GitHub Releases](https://github.com/nansheng1009/veylume-downloads/releases)。
+
 ## 下载与安装
 
 1. 在 Releases 中按平台选择版本，下载安装包和 `SHA256SUMS-COMPLETE.txt` 或对应校验文件；原始文件名可在 `INSTALLERS-COMPLETE.json` 中查看。
